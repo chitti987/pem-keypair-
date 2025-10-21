@@ -1,0 +1,54 @@
+Command for installing docker in ubuntu
+
+sudo apt-get install [docker.io](http://docker.io/)
+
+### Step 1: Login to Docker Hub
+
+1. Open your terminal and type:
+    
+    ```
+    docker login
+    ```
+    
+2. Enter your Docker Hub username when prompted.
+3. Go to your Docker Hub account settings and create a **Personal Access Token**.
+4. Use the generated token in the password field in the terminal.
+
+### Step 2: Pull an Image from Docker Hub
+
+1. To pull an image, use the command:
+    
+    ```
+    docker pull hello-world
+    ```
+    
+
+### Step 3: Verify the Image
+
+1. To see if the image is downloaded, type:
+    
+    ```
+    docker images
+    ```
+    
+    This will display a list of all downloaded images.
+    
+
+### Step 4: Run the Image
+
+1. To run the pulled image, type:
+    
+    ```
+    docker run hello-world
+    ```
+    
+
+### Step 5: Test Locally
+
+1. To test Docker functionality locally, you can also use:
+    
+    ```
+    docker run hello-world
+    ```
+    
+    This will display a success message if everything is working correctly.
